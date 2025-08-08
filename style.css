@@ -1,0 +1,75 @@
+/* NAVBAR STYLE */
+nav{
+  display: flex;              /* Met les enfants en ligne */
+  align-items: center;        /* Aligne verticalement */
+  justify-content: space-between;
+  background-color: rgb(130, 130, 220);
+}
+
+.petite {
+
+width:60px;
+padding-left: 40px;
+border-radius: 50%;
+
+
+}
+
+li{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: small;
+    background-color: azure;
+    padding-right :2px;
+
+}
+
+
+ul {
+    list-style: none;
+    display: flex;
+    gap:40px;
+    margin-right: 20px;
+}
+
+.Titre{
+    color:blue;
+}
+
+.photo img{
+    width: 400px;
+    border: solid 2px rgb(71, 116, 240) ;
+    border-radius: 10px;
+    box-shadow: 8 8 16 20 rgb(215, 47, 100);
+    
+}
+
+.Paragr{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
+     'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+     font-size:13px;
+    }
+
+a{
+    text-decoration: none;
+    color: bisque;
+    background-color: rgb(107, 107, 202);
+    border:solid 2px yellow ;
+    border-radius: 2px;
+    padding: 30px 30 px;
+}
+
+a:hover{
+background-color: blue;
+cursor: pointer;
+}
+
+.container{
+    display:flex;
+   flex-direction: column;
+    align-items:center ; */
+   
+  
+    
+
+}
